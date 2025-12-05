@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection Rolex</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo-left">
+            <img src="images/Logo_Rolex.jpg" alt="Logo Rolex" class="rolex-logo">
+        </div>
+        <div class="header-content">
+            <h1>Catalogue Rolex</h1>
+            <p>By: Omar El Mamoune</p>
+        </div>
+        <div class="logo-right">
+            <img src="images/Logo_Rolex.jpg" alt="Logo Rolex" class="rolex-logo">
+        </div>
+    </div>
+
+    <nav class="brand-nav">
+        <button class="brand-btn" data-brand="Rolex">Rolex</button>
+        <button class="brand-btn" data-brand="Audemars Piguet">Audemars Piguet</button>
+    </nav>
+
+    <div class="container">
+        <div class="gallery" id="watchGallery"></div>
+    </div>
+
+    <!-- Modal pour affichage en grand -->
+    <div id="imageModal" class="modal" style="display:none;">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <img class="modal-content" id="modalImg" src="" alt="Montre en grand">
+        <div id="modalCaption"></div>
+    </div>
+
+    <script src="js/script.js?v=1.3"></script>
+</body>
+</html>
